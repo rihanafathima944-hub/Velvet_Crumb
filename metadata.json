@@ -1,0 +1,6 @@
+{
+  "name": "Velvet Crumb — Artisanal Patisserie",
+  "description": "Luxury artisanal dessert shop and bespoke patisserie with interactive menu, slide-over cart with WhatsApp ordering, and custom cake inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
