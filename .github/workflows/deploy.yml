@@ -27,12 +27,12 @@ jobs:
           node-version: 22
 
       - name: Install dependencies
-        run: npm install
+        run: npm install --legacy-peer-deps
 
       - name: Build production bundle
         env:
           NODE_ENV: production
-          VITE_BASE_PATH: ./
+          VITE_BASE_PATH: /Velvet_Crumb/
         run: npm run build
 
       - name: Add .nojekyll to dist
